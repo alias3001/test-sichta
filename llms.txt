@@ -1,0 +1,3 @@
+# Sichta connectivity test
+
+> This file was opened by the Sichta Web GitHub App to prove the PR pipeline works. Safe to close.
